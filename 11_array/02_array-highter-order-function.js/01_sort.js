@@ -27,5 +27,16 @@ const users = [
     { name: '캥거루', age: 3}
 ];
 
-users.sort((a,b) => a.age - b.age); // 나이 기준 정렬
+users.sort((a,b) => b.age - a.age); // 나이 기준 정렬
 
+
+
+const notion_numbers = [2, 7, 15, 19, 37]
+
+sum = 0;
+notion_numbers.forEach(num => {
+    sum += num
+})
+
+console.log(sum);
+// 모든 요소의 합 구하기?
